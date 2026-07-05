@@ -1,3 +1,5 @@
+[![CI](https://github.com/shadowmodder/calibrate-ml/actions/workflows/ci.yml/badge.svg)](https://github.com/shadowmodder/calibrate-ml/actions/workflows/ci.yml)
+
 # calibrate-ml
 
 Raw classifier scores are not probabilities. A fraud model outputting 0.9 does not mean 90% chance of fraud — it means "ranked high relative to training data," which is a different thing. `calibrate-ml` turns those scores into actual probabilities with **Platt scaling** (parametric sigmoid fit) or **isotonic regression** (non-parametric step function), and measures what's left with ECE and Brier score.
